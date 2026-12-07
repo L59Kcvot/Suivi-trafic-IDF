@@ -120,6 +120,21 @@
       "status": "future",
       "title": "Bus 116 : Travaux - Arrêt(s) non desservi(s)"
     },
+    "116__1ac7cdba-3e55-4f11-bdd5-28ca9ff9dc8d": {
+      "cause": "perturbation",
+      "disruption_id": "1ac7cdba-3e55-4f11-bdd5-28ca9ff9dc8d",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "116",
+      "line_name": "116",
+      "mode": "bus",
+      "period_end": "20261212T210000",
+      "period_start": "20261212T160000",
+      "raw_cause": "perturbation",
+      "severity": "Bloquante passante",
+      "status": "future",
+      "title": "<p>La ligne 116 sera déviée : les arrêts situés entre Victor Basch et Nogent-le-Perreux RER ne seront plus desservis en direction de Champigny – Saint-Maur <RER>. Quand : samedi 12 décembre 2026, de 1"
+    },
     "116__1b185289-d4c0-42ac-b895-661cadba9b16": {
       "cause": "perturbation",
       "disruption_id": "1b185289-d4c0-42ac-b895-661cadba9b16",
@@ -439,7 +454,7 @@
       "cause": "Travaux",
       "disruption_id": "da6855a3-3e28-45f9-9b7b-ff7925e391cc",
       "first_seen": "2026-12-05T21:46:32.352385+00:00",
-      "last_seen": "2026-12-07T01:58:33.552162+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
       "line_code": "116",
       "line_name": "116",
       "mode": "bus",
@@ -484,7 +499,7 @@
       "cause": "perturbation",
       "disruption_id": "f2608d5d-97bc-433c-a9e9-2194525c52b9",
       "first_seen": "2026-12-05T21:46:32.352385+00:00",
-      "last_seen": "2026-12-07T01:58:33.552162+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
       "line_code": "116",
       "line_name": "116",
       "mode": "bus",
@@ -1859,6 +1874,21 @@
       "severity": "Bloquante passante",
       "status": "active",
       "title": "Bus 124 : Travaux - Arrêt(s) non desservi(s)"
+    },
+    "124__4bc46a2f-db64-4371-88fd-55c16ba21c9d": {
+      "cause": "perturbation",
+      "disruption_id": "4bc46a2f-db64-4371-88fd-55c16ba21c9d",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "124",
+      "line_name": "124",
+      "mode": "bus",
+      "period_end": "20261213T230000",
+      "period_start": "20261213T080000",
+      "raw_cause": "perturbation",
+      "severity": "Bloquante passante",
+      "status": "future",
+      "title": "Bus 124 : Manifestation - Arrêt(s) non desservi(s)"
     },
     "124__4c3e3b8a-92b1-45e4-80a3-1a5a5997517d": {
       "cause": "Travaux",
@@ -5535,6 +5565,21 @@
       "status": "future",
       "title": "Arrêt(s) non desservi(s)"
     },
+    "127__8e09b3f9-3502-4d97-a177-f36756049b9e": {
+      "cause": "Travaux",
+      "disruption_id": "8e09b3f9-3502-4d97-a177-f36756049b9e",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "127",
+      "line_name": "127",
+      "mode": "bus",
+      "period_end": "20261207T112311",
+      "period_start": "20261207T112211",
+      "raw_cause": "travaux",
+      "severity": "Bloquante passante",
+      "status": "past",
+      "title": "Bus 127 : Travaux - Arrêt(s) non desservi(s)"
+    },
     "127__914d2f90-a81e-44ac-8c90-abc06de01a8e": {
       "cause": "Travaux",
       "disruption_id": "914d2f90-a81e-44ac-8c90-abc06de01a8e",
@@ -6120,6 +6165,21 @@
       "status": "future",
       "title": "Bus 127 : Manifestation - Arrêt(s) non desservi(s)"
     },
+    "127__f834b781-140b-4910-83ee-16bc9b1481e6": {
+      "cause": "perturbation",
+      "disruption_id": "f834b781-140b-4910-83ee-16bc9b1481e6",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "127",
+      "line_name": "127",
+      "mode": "bus",
+      "period_end": "20261207T133000",
+      "period_start": "20261207T112200",
+      "raw_cause": "perturbation",
+      "severity": "Bloquante passante",
+      "status": "active",
+      "title": "Bus 127 : Incident sur la voie publique - Arrêt(s) non desservi(s)"
+    },
     "127__fba23b15-9c36-4621-b62a-853239880b2f": {
       "cause": "Travaux",
       "disruption_id": "fba23b15-9c36-4621-b62a-853239880b2f",
@@ -6604,7 +6664,7 @@
       "cause": "Travaux",
       "disruption_id": "09f80e76-1774-4483-8a13-2a71d2d56d6e",
       "first_seen": "2026-12-04T07:44:39.173774+00:00",
-      "last_seen": "2026-12-07T01:58:33.552162+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
       "line_code": "140",
       "line_name": "140",
       "mode": "bus",
@@ -9439,7 +9499,7 @@
       "cause": "Travaux",
       "disruption_id": "5f9ae65b-368d-4a6f-959a-ae63366c4afc",
       "first_seen": "2026-12-05T21:46:32.352385+00:00",
-      "last_seen": "2026-12-07T01:58:33.552162+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
       "line_code": "178",
       "line_name": "178",
       "mode": "bus",
@@ -10234,7 +10294,7 @@
       "cause": "perturbation",
       "disruption_id": "6eb457bb-5930-4113-ac5c-63e6fe94a4c6",
       "first_seen": "2026-11-28T12:47:11.697562+00:00",
-      "last_seen": "2026-12-07T01:58:33.552162+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
       "line_code": "210",
       "line_name": "210",
       "mode": "bus",
@@ -10804,7 +10864,7 @@
       "cause": "Travaux",
       "disruption_id": "d8c9f521-1904-48d6-a0fb-fc2ac25c496b",
       "first_seen": "2026-12-04T23:27:24.873519+00:00",
-      "last_seen": "2026-12-07T01:58:33.552162+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
       "line_code": "210",
       "line_name": "210",
       "mode": "bus",
@@ -10939,7 +10999,7 @@
       "cause": "perturbation",
       "disruption_id": "ed660547-341e-4355-9b7e-260e1e52b6b1",
       "first_seen": "2026-12-04T23:27:24.873519+00:00",
-      "last_seen": "2026-12-07T01:58:33.552162+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
       "line_code": "210",
       "line_name": "210",
       "mode": "bus",
@@ -11029,7 +11089,7 @@
       "cause": "Travaux",
       "disruption_id": "c0cc8729-201f-4da4-9b32-a7d387a84b65",
       "first_seen": "2026-12-03T11:57:44.859266+00:00",
-      "last_seen": "2026-12-07T01:58:33.552162+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
       "line_code": "214",
       "line_name": "214",
       "mode": "bus",
@@ -13635,6 +13695,21 @@
       "status": "active",
       "title": "Bus 274 : Travaux - Arrêt(s) non desservi(s)"
     },
+    "274__975b1cb3-e1fb-4492-a16a-9e7265bcc84d": {
+      "cause": "Travaux",
+      "disruption_id": "975b1cb3-e1fb-4492-a16a-9e7265bcc84d",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "274",
+      "line_name": "274",
+      "mode": "bus",
+      "period_end": "20261212T033000",
+      "period_start": "20261118T040000",
+      "raw_cause": "travaux",
+      "severity": "Bloquante passante",
+      "status": "active",
+      "title": "Bus 274 : Travaux - Arrêt(s) non desservi(s)"
+    },
     "274__9ad3c7a8-3e10-47e4-b733-017c58109209": {
       "cause": "Travaux",
       "disruption_id": "9ad3c7a8-3e10-47e4-b733-017c58109209",
@@ -13855,6 +13930,21 @@
       "mode": "bus",
       "period_end": "20261128T033600",
       "period_start": "20261120T053600",
+      "raw_cause": "travaux",
+      "severity": "Bloquante passante",
+      "status": "active",
+      "title": "Bus 274 : Travaux - Arrêt(s) non desservi(s)"
+    },
+    "274__be8069cf-6584-4db2-9fba-a5c19eef85b7": {
+      "cause": "Travaux",
+      "disruption_id": "be8069cf-6584-4db2-9fba-a5c19eef85b7",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "274",
+      "line_name": "274",
+      "mode": "bus",
+      "period_end": "20261212T033000",
+      "period_start": "20261203T040200",
       "raw_cause": "travaux",
       "severity": "Bloquante passante",
       "status": "active",
@@ -14369,6 +14459,21 @@
       "severity": "Bloquante passante",
       "status": "past",
       "title": "Bus 303 : Travaux - Arrêt(s) non desservi(s)"
+    },
+    "303__34511d7a-d88b-4701-907b-0fa977e84032": {
+      "cause": "perturbation",
+      "disruption_id": "34511d7a-d88b-4701-907b-0fa977e84032",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "303",
+      "line_name": "303",
+      "mode": "bus",
+      "period_end": "20261209T220000",
+      "period_start": "20261209T173000",
+      "raw_cause": "perturbation",
+      "severity": "Bloquante passante",
+      "status": "future",
+      "title": "Bus 303 : Marché/brocante - Arrêt(s) non desservi(s)"
     },
     "303__37d0b7ad-d6e4-4120-9345-7b565e1867a0": {
       "cause": "Travaux",
@@ -15124,7 +15229,7 @@
       "cause": "perturbation",
       "disruption_id": "c72ba165-2c5c-4fd3-8a48-5e6d44d4610c",
       "first_seen": "2026-12-05T21:46:32.352385+00:00",
-      "last_seen": "2026-12-07T01:58:33.552162+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
       "line_code": "303",
       "line_name": "303",
       "mode": "bus",
@@ -15625,6 +15730,21 @@
       "mode": "bus",
       "period_end": "20261031T201013",
       "period_start": "20261031T194610",
+      "raw_cause": "travaux",
+      "severity": "Bloquante passante",
+      "status": "active",
+      "title": "Bus 340 : Travaux - Arrêt(s) non desservi(s)"
+    },
+    "340__ac73e1a3-7d49-4a12-ad15-9ce34c4b272a": {
+      "cause": "Travaux",
+      "disruption_id": "ac73e1a3-7d49-4a12-ad15-9ce34c4b272a",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "340",
+      "line_name": "340",
+      "mode": "bus",
+      "period_end": "20270228T033000",
+      "period_start": "20261202T113100",
       "raw_cause": "travaux",
       "severity": "Bloquante passante",
       "status": "active",
@@ -16230,6 +16350,21 @@
       "status": "active",
       "title": "⚠🚍 Ligne 6401 - mercredi 7 octobre 2026"
     },
+    "6401__0821f81e-4422-4aea-8a55-4bae77b196b5": {
+      "cause": "perturbation",
+      "disruption_id": "0821f81e-4422-4aea-8a55-4bae77b196b5",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6401",
+      "line_name": "6401",
+      "mode": "bus",
+      "period_end": "20261207T180000",
+      "period_start": "20261207T083000",
+      "raw_cause": "perturbation",
+      "severity": "bloquante",
+      "status": "active",
+      "title": "⚠🚍#InfoTrafic - Ligne 6401 - Lundi 7 décembre 2026"
+    },
     "6401__0992b205-ff87-4d39-a171-9d1437485819": {
       "cause": "perturbation",
       "disruption_id": "0992b205-ff87-4d39-a171-9d1437485819",
@@ -16249,7 +16384,7 @@
       "cause": "perturbation",
       "disruption_id": "0b226f7b-6957-4d5f-8031-f53dfc6d7e73",
       "first_seen": "2026-12-03T11:57:44.859266+00:00",
-      "last_seen": "2026-12-07T01:58:33.552162+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
       "line_code": "6401",
       "line_name": "6401",
       "mode": "bus",
@@ -16379,6 +16514,21 @@
       "severity": "perturbée",
       "status": "active",
       "title": "⚠🚍 Ligne 6401 - mardi 20 octobre 2026"
+    },
+    "6401__208db448-5ef5-4286-854d-b77c2016c2df": {
+      "cause": "Mouvement social",
+      "disruption_id": "208db448-5ef5-4286-854d-b77c2016c2df",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6401",
+      "line_name": "6401",
+      "mode": "bus",
+      "period_end": "20261210T235900",
+      "period_start": "20261207T103800",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍Mouvement Social - Le 9 et 10 décembre 2026"
     },
     "6401__214b3ef2-4b17-4a9d-aab5-2c82e805ce2c": {
       "cause": "perturbation",
@@ -16574,6 +16724,21 @@
       "severity": "perturbée",
       "status": "active",
       "title": "⚠🚍 Ligne 6401 - mardi 27 octobre 2026"
+    },
+    "6401__46e983f6-31e4-4147-b306-11dc383e0f29": {
+      "cause": "perturbation",
+      "disruption_id": "46e983f6-31e4-4147-b306-11dc383e0f29",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6401",
+      "line_name": "6401",
+      "mode": "bus",
+      "period_end": "20261207T140000",
+      "period_start": "20261207T114000",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍 Ligne 6401 - lundi 7 décembre 2026"
     },
     "6401__47f9a3aa-e8af-4fa2-afa7-2b964bc1a868": {
       "cause": "perturbation",
@@ -17029,7 +17194,7 @@
       "cause": "perturbation",
       "disruption_id": "9c4b79b6-6412-432d-80b8-69e0b7676c0e",
       "first_seen": "2026-09-26T12:32:46.125182+00:00",
-      "last_seen": "2026-12-07T01:58:33.552162+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
       "line_code": "6401",
       "line_name": "6401",
       "mode": "bus",
@@ -17179,7 +17344,7 @@
       "cause": "perturbation",
       "disruption_id": "b7f8f276-001c-4a36-b569-312ae2562774",
       "first_seen": "2026-11-17T10:59:04.927181+00:00",
-      "last_seen": "2026-12-07T01:58:33.552162+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
       "line_code": "6401",
       "line_name": "6401",
       "mode": "bus",
@@ -17655,6 +17820,21 @@
       "status": "active",
       "title": "⚠🚍 Ligne 6402 - jeudi 12 novembre 2026"
     },
+    "6402__0dbe541f-bbc2-4825-910a-8cbf318ae110": {
+      "cause": "perturbation",
+      "disruption_id": "0dbe541f-bbc2-4825-910a-8cbf318ae110",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6402",
+      "line_name": "6402",
+      "mode": "bus",
+      "period_end": "20261207T130000",
+      "period_start": "20261207T060800",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "<p><p>En raison de contraintes d'exploitation, les départs suivants sont supprimés :</p><p> ❌Départs de Gare d'Argenteuil : 06h57, 07h21, 08h03, 08h33</p><p> ❌Départs de Gare d'Enghien-les-Bains : 06h"
+    },
     "6402__1486d212-462b-427c-9323-5ea0a4160bb0": {
       "cause": "perturbation",
       "disruption_id": "1486d212-462b-427c-9323-5ea0a4160bb0",
@@ -17684,6 +17864,21 @@
       "severity": "perturbée",
       "status": "active",
       "title": "<p><strong>⚠️Mouvement social - À partir du lundi 19 octobre 2026</strong></p><p>&nbsp;</p><p>En raison d'un mouvement social, des perturbations peuvent survenir sur les lignes <strong>6401</strong>, "
+    },
+    "6402__208db448-5ef5-4286-854d-b77c2016c2df": {
+      "cause": "Mouvement social",
+      "disruption_id": "208db448-5ef5-4286-854d-b77c2016c2df",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6402",
+      "line_name": "6402",
+      "mode": "bus",
+      "period_end": "20261210T235900",
+      "period_start": "20261207T103800",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍Mouvement Social - Le 9 et 10 décembre 2026"
     },
     "6402__2e26cc7c-216f-44d3-a5a8-2c57b2454c0e": {
       "cause": "perturbation",
@@ -18139,7 +18334,7 @@
       "cause": "perturbation",
       "disruption_id": "9c4b79b6-6412-432d-80b8-69e0b7676c0e",
       "first_seen": "2026-09-26T12:32:46.125182+00:00",
-      "last_seen": "2026-12-07T01:58:33.552162+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
       "line_code": "6402",
       "line_name": "6402",
       "mode": "bus",
@@ -18495,6 +18690,21 @@
       "status": "active",
       "title": "<p><p>⚠🚍 Ligne 6403 - mardi 13 octobre 2026</p><p>En raison de contraintes d'exploitation, les départs suivants sont supprimés :</p><p>❌Départs de Gare d'Argenteuil : 12h00, 13h24, 15h00, 16h48, 18h12"
     },
+    "6403__208db448-5ef5-4286-854d-b77c2016c2df": {
+      "cause": "Mouvement social",
+      "disruption_id": "208db448-5ef5-4286-854d-b77c2016c2df",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6403",
+      "line_name": "6403",
+      "mode": "bus",
+      "period_end": "20261210T235900",
+      "period_start": "20261207T103800",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍Mouvement Social - Le 9 et 10 décembre 2026"
+    },
     "6403__236beaec-49d8-41fb-ac76-b749d096a8e7": {
       "cause": "perturbation",
       "disruption_id": "236beaec-49d8-41fb-ac76-b749d096a8e7",
@@ -18630,6 +18840,21 @@
       "status": "active",
       "title": "⚠🚍 Mouvement social - mercredi 2 décembre 2026"
     },
+    "6403__6c1185ca-1c8b-4a08-9d48-f5ba1125647f": {
+      "cause": "perturbation",
+      "disruption_id": "6c1185ca-1c8b-4a08-9d48-f5ba1125647f",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6403",
+      "line_name": "6403",
+      "mode": "bus",
+      "period_end": "20261207T130000",
+      "period_start": "20261207T061100",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍 Ligne 6403 - lundi 7 décembre 2026"
+    },
     "6403__6e8ae989-5cc0-4465-b905-ff0a33fc20a7": {
       "cause": "perturbation",
       "disruption_id": "6e8ae989-5cc0-4465-b905-ff0a33fc20a7",
@@ -18724,7 +18949,7 @@
       "cause": "perturbation",
       "disruption_id": "9c4b79b6-6412-432d-80b8-69e0b7676c0e",
       "first_seen": "2026-09-26T12:32:46.125182+00:00",
-      "last_seen": "2026-12-07T01:58:33.552162+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
       "line_code": "6403",
       "line_name": "6403",
       "mode": "bus",
@@ -19110,6 +19335,21 @@
       "status": "active",
       "title": "⚠🚍 Ligne 6404 - jeudi 5 novembre 2026"
     },
+    "6404__208db448-5ef5-4286-854d-b77c2016c2df": {
+      "cause": "Mouvement social",
+      "disruption_id": "208db448-5ef5-4286-854d-b77c2016c2df",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6404",
+      "line_name": "6404",
+      "mode": "bus",
+      "period_end": "20261210T235900",
+      "period_start": "20261207T103800",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍Mouvement Social - Le 9 et 10 décembre 2026"
+    },
     "6404__20973666-1c72-47b4-a959-16ffd677a5ff": {
       "cause": "perturbation",
       "disruption_id": "20973666-1c72-47b4-a959-16ffd677a5ff",
@@ -19319,6 +19559,21 @@
       "severity": "bloquante",
       "status": "active",
       "title": "⚠🚍 Mouvement social - mercredi 2 décembre 2026"
+    },
+    "6404__712648ad-adea-41c3-be9a-398dbef06165": {
+      "cause": "perturbation",
+      "disruption_id": "712648ad-adea-41c3-be9a-398dbef06165",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6404",
+      "line_name": "6404",
+      "mode": "bus",
+      "period_end": "20261207T130000",
+      "period_start": "20261207T063300",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "<p><p>En raison de contraintes d'exploitation, les départs suivants sont supprimés :</p><p> ❌Départs de Gare de Houilles - Carrières-sur-Seine : 06h50, 06h58, 07h20, 07h30, 08h02, 08h12, 08h35, 08h45,"
     },
     "6404__71e943b2-ff65-4880-bc24-676ea71c8e4a": {
       "cause": "perturbation",
@@ -19815,6 +20070,21 @@
       "status": "active",
       "title": "<p><p>⚠🚍 Ligne 6405 - lundi 28 septembre 2026</p><p>En raison de contraintes d'exploitation, les départs suivants sont supprimés :</p><p>❌Départs de Jules Ferry : 07h37, 08h00</p><p>❌Départ de Gare du"
     },
+    "6405__208db448-5ef5-4286-854d-b77c2016c2df": {
+      "cause": "Mouvement social",
+      "disruption_id": "208db448-5ef5-4286-854d-b77c2016c2df",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6405",
+      "line_name": "6405",
+      "mode": "bus",
+      "period_end": "20261210T235900",
+      "period_start": "20261207T103800",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍Mouvement Social - Le 9 et 10 décembre 2026"
+    },
     "6405__215b3912-71ec-4ec2-91a5-8c4b80408b55": {
       "cause": "perturbation",
       "disruption_id": "215b3912-71ec-4ec2-91a5-8c4b80408b55",
@@ -19935,6 +20205,21 @@
       "status": "active",
       "title": "⚠🚍 Ligne 6405 - mardi 27 octobre 2026"
     },
+    "6405__45dd828c-8530-45e0-9a01-960583bb3616": {
+      "cause": "perturbation",
+      "disruption_id": "45dd828c-8530-45e0-9a01-960583bb3616",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6405",
+      "line_name": "6405",
+      "mode": "bus",
+      "period_end": "20261207T130000",
+      "period_start": "20261207T065000",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "<p><p>En raison de contraintes d'exploitation, les départs suivants sont supprimés :</p><p> ❌Départs de Jules Ferry : 07h37, 07h48, 08h00, 08h10</p><p> ❌Départs de Gare du Vésinet - Le Pecq : 07h45, 0"
+    },
     "6405__46ed47be-d5dd-4037-b011-411b294912cb": {
       "cause": "perturbation",
       "disruption_id": "46ed47be-d5dd-4037-b011-411b294912cb",
@@ -20054,6 +20339,21 @@
       "severity": "perturbée",
       "status": "active",
       "title": "⚠🚍#InfoTrafic - Ligne 6405 - Mardi 10 novembre 2026"
+    },
+    "6405__843ebdc7-4b8e-43f4-b013-b35272abe500": {
+      "cause": "perturbation",
+      "disruption_id": "843ebdc7-4b8e-43f4-b013-b35272abe500",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6405",
+      "line_name": "6405",
+      "mode": "bus",
+      "period_end": "20261207T130000",
+      "period_start": "20261207T064800",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍 Ligne 6405 - lundi 7 décembre 2026"
     },
     "6405__88667849-3bdc-41b4-80cd-28946b944014": {
       "cause": "perturbation",
@@ -20490,6 +20790,36 @@
       "status": "active",
       "title": "⚠🚍 Ligne 6411 - lundi 2 novembre 2026"
     },
+    "6411__208db448-5ef5-4286-854d-b77c2016c2df": {
+      "cause": "Mouvement social",
+      "disruption_id": "208db448-5ef5-4286-854d-b77c2016c2df",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6411",
+      "line_name": "6411",
+      "mode": "bus",
+      "period_end": "20261210T235900",
+      "period_start": "20261207T103800",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍Mouvement Social - Le 9 et 10 décembre 2026"
+    },
+    "6411__2962269b-f0a3-44ec-8ed1-3a8b009c6a77": {
+      "cause": "perturbation",
+      "disruption_id": "2962269b-f0a3-44ec-8ed1-3a8b009c6a77",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6411",
+      "line_name": "6411",
+      "mode": "bus",
+      "period_end": "20261207T130000",
+      "period_start": "20261207T062700",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "<p><p>En raison de contraintes d'exploitation, les départs suivants sont supprimés :</p><p> ❌Départ de Gare d'Argenteuil : 08h30</p><p> ❌Départ de Gare de Sartrouville : 09h25</p><p>Nous vous prions d"
+    },
     "6411__2e9f9144-817e-4e62-bb6f-5f2abf598425": {
       "cause": "perturbation",
       "disruption_id": "2e9f9144-817e-4e62-bb6f-5f2abf598425",
@@ -20674,7 +21004,7 @@
       "cause": "perturbation",
       "disruption_id": "9c4b79b6-6412-432d-80b8-69e0b7676c0e",
       "first_seen": "2026-09-26T12:32:46.125182+00:00",
-      "last_seen": "2026-12-07T01:58:33.552162+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
       "line_code": "6411",
       "line_name": "6411",
       "mode": "bus",
@@ -21049,7 +21379,7 @@
       "cause": "Travaux",
       "disruption_id": "9659361c-ab6f-45a8-8a24-97fac24acca8",
       "first_seen": "2026-09-26T12:32:46.125182+00:00",
-      "last_seen": "2026-12-07T01:58:33.552162+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
       "line_code": "6412",
       "line_name": "6412",
       "mode": "bus",
@@ -21079,7 +21409,7 @@
       "cause": "perturbation",
       "disruption_id": "a9e82ead-5fa7-45cf-8b09-648d454d0b5a",
       "first_seen": "2026-11-14T05:31:23.760214+00:00",
-      "last_seen": "2026-12-07T01:58:33.552162+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
       "line_code": "6412",
       "line_name": "6412",
       "mode": "bus",
@@ -21149,6 +21479,21 @@
       "severity": "perturbée",
       "status": "active",
       "title": "<p><strong>⚠️🚍Mouvement social - Vendredi 09 octobre 2026</strong></p><p><br>En raison d'un mouvement social, des perturbations sont à prévoir sur vos lignes <strong>6401, 6402, 6403, 6411, 6413, 6414"
+    },
+    "6413__208db448-5ef5-4286-854d-b77c2016c2df": {
+      "cause": "Mouvement social",
+      "disruption_id": "208db448-5ef5-4286-854d-b77c2016c2df",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6413",
+      "line_name": "6413",
+      "mode": "bus",
+      "period_end": "20261210T235900",
+      "period_start": "20261207T103800",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍Mouvement Social - Le 9 et 10 décembre 2026"
     },
     "6413__3113c729-bf7b-49ef-bdbc-253f274fb265": {
       "cause": "perturbation",
@@ -21244,7 +21589,7 @@
       "cause": "perturbation",
       "disruption_id": "9c4b79b6-6412-432d-80b8-69e0b7676c0e",
       "first_seen": "2026-09-26T12:32:46.125182+00:00",
-      "last_seen": "2026-12-07T01:58:33.552162+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
       "line_code": "6413",
       "line_name": "6413",
       "mode": "bus",
@@ -21374,6 +21719,36 @@
       "severity": "perturbée",
       "status": "past",
       "title": "<p><p>⚠🚍 Ligne 6414 - lundi 26 octobre 2026</p><p>En raison de contraintes d'exploitation, les départs suivants sont supprimés :</p><p>❌Départs de Gare d'Argenteuil : 14h55, 16h25, 18h33</p><p>❌Départ"
+    },
+    "6414__208db448-5ef5-4286-854d-b77c2016c2df": {
+      "cause": "Mouvement social",
+      "disruption_id": "208db448-5ef5-4286-854d-b77c2016c2df",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6414",
+      "line_name": "6414",
+      "mode": "bus",
+      "period_end": "20261210T235900",
+      "period_start": "20261207T103800",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍Mouvement Social - Le 9 et 10 décembre 2026"
+    },
+    "6414__391ae8f1-e154-4f33-9fc2-ae80b9e14a26": {
+      "cause": "perturbation",
+      "disruption_id": "391ae8f1-e154-4f33-9fc2-ae80b9e14a26",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6414",
+      "line_name": "6414",
+      "mode": "bus",
+      "period_end": "20261207T130000",
+      "period_start": "20261207T060300",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍 Ligne 6414 - lundi 7 décembre 2026"
     },
     "6414__3fe5d31c-1450-485b-b0fe-2101c0feebf8": {
       "cause": "perturbation",
@@ -21544,7 +21919,7 @@
       "cause": "perturbation",
       "disruption_id": "9c4b79b6-6412-432d-80b8-69e0b7676c0e",
       "first_seen": "2026-09-26T12:32:46.125182+00:00",
-      "last_seen": "2026-12-07T01:58:33.552162+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
       "line_code": "6414",
       "line_name": "6414",
       "mode": "bus",
@@ -21779,6 +22154,21 @@
       "severity": "perturbée",
       "status": "active",
       "title": "<p><p>⚠🚍 Ligne 6415 - mercredi 7 octobre 2026</p><p>En raison de contraintes d'exploitation, le départ suivant est supprimé :</p><p>❌Départ de La Tour : 06h05</p><p>Nous vous prions de bien vouloir no"
+    },
+    "6415__208db448-5ef5-4286-854d-b77c2016c2df": {
+      "cause": "Mouvement social",
+      "disruption_id": "208db448-5ef5-4286-854d-b77c2016c2df",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6415",
+      "line_name": "6415",
+      "mode": "bus",
+      "period_end": "20261210T235900",
+      "period_start": "20261207T103800",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍Mouvement Social - Le 9 et 10 décembre 2026"
     },
     "6415__250e04e9-f47a-4fe7-b4d7-a00d224081d9": {
       "cause": "perturbation",
@@ -22065,6 +22455,21 @@
       "status": "active",
       "title": "⚠🚍 Ligne 6415 - jeudi 3 décembre 2026"
     },
+    "6415__e09e0daa-e25f-4ec0-9dae-1bda0b81c284": {
+      "cause": "perturbation",
+      "disruption_id": "e09e0daa-e25f-4ec0-9dae-1bda0b81c284",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6415",
+      "line_name": "6415",
+      "mode": "bus",
+      "period_end": "20261207T130000",
+      "period_start": "20261207T064500",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍 Ligne 6415 - lundi 7 décembre 2026"
+    },
     "6415__e0b6df12-22c5-49b5-9f88-d06f0b8f517d": {
       "cause": "perturbation",
       "disruption_id": "e0b6df12-22c5-49b5-9f88-d06f0b8f517d",
@@ -22170,6 +22575,21 @@
       "status": "active",
       "title": "⚠🚍 Ligne 6416 - lundi 30 novembre 2026"
     },
+    "6416__208db448-5ef5-4286-854d-b77c2016c2df": {
+      "cause": "Mouvement social",
+      "disruption_id": "208db448-5ef5-4286-854d-b77c2016c2df",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6416",
+      "line_name": "6416",
+      "mode": "bus",
+      "period_end": "20261210T235900",
+      "period_start": "20261207T103800",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍Mouvement Social - Le 9 et 10 décembre 2026"
+    },
     "6416__2a15f41b-0103-42cd-9385-04fc42974c42": {
       "cause": "perturbation",
       "disruption_id": "2a15f41b-0103-42cd-9385-04fc42974c42",
@@ -22264,7 +22684,7 @@
       "cause": "perturbation",
       "disruption_id": "9c4b79b6-6412-432d-80b8-69e0b7676c0e",
       "first_seen": "2026-09-26T12:32:46.125182+00:00",
-      "last_seen": "2026-12-07T01:58:33.552162+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
       "line_code": "6416",
       "line_name": "6416",
       "mode": "bus",
@@ -22515,6 +22935,21 @@
       "status": "active",
       "title": "<p>&nbsp;</p><p><strong>⚠🚍 Ligne 6417 - lundi 16 novembre 2026</strong></p><p>En raison de&nbsp;contraintes d'exploitation,&nbsp;les départs&nbsp;suivants sont supprimés&nbsp;:</p><p>❌Départs de Gare "
     },
+    "6417__208db448-5ef5-4286-854d-b77c2016c2df": {
+      "cause": "Mouvement social",
+      "disruption_id": "208db448-5ef5-4286-854d-b77c2016c2df",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6417",
+      "line_name": "6417",
+      "mode": "bus",
+      "period_end": "20261210T235900",
+      "period_start": "20261207T103800",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍Mouvement Social - Le 9 et 10 décembre 2026"
+    },
     "6417__20cc3290-96ee-4fb6-a970-b61584ce48a3": {
       "cause": "perturbation",
       "disruption_id": "20cc3290-96ee-4fb6-a970-b61584ce48a3",
@@ -22709,6 +23144,21 @@
       "severity": "perturbée",
       "status": "active",
       "title": "⚠🚍 Ligne 6417 - vendredi 20 novembre 2026"
+    },
+    "6417__53ad9ae3-3b9b-4433-a4f2-8d7d22e1d17f": {
+      "cause": "perturbation",
+      "disruption_id": "53ad9ae3-3b9b-4433-a4f2-8d7d22e1d17f",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6417",
+      "line_name": "6417",
+      "mode": "bus",
+      "period_end": "20261207T130000",
+      "period_start": "20261207T061500",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "<p><p>En raison de contraintes d'exploitation, les départs suivants sont supprimés :</p><p> ❌Départs de Gare de Sartrouville : 06h53, 07h41, 08h30</p><p> ❌Départs de Gare de Rueil-Malmaison : 06h56, 0"
     },
     "6417__53c208e3-e55d-4517-9489-5f8f041d8104": {
       "cause": "perturbation",
@@ -23385,6 +23835,21 @@
       "status": "active",
       "title": "⚠🚍 Ligne 6418 - mardi 6 octobre 2026"
     },
+    "6418__208db448-5ef5-4286-854d-b77c2016c2df": {
+      "cause": "Mouvement social",
+      "disruption_id": "208db448-5ef5-4286-854d-b77c2016c2df",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6418",
+      "line_name": "6418",
+      "mode": "bus",
+      "period_end": "20261210T235900",
+      "period_start": "20261207T103800",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍Mouvement Social - Le 9 et 10 décembre 2026"
+    },
     "6418__2d050778-3bf3-4f83-8273-6abe6338c109": {
       "cause": "perturbation",
       "disruption_id": "2d050778-3bf3-4f83-8273-6abe6338c109",
@@ -23565,6 +24030,21 @@
       "status": "active",
       "title": "⚠🚍#InfoTrafic - Ligne 6419 - Vendredi 4 décembre 2026"
     },
+    "6419__208db448-5ef5-4286-854d-b77c2016c2df": {
+      "cause": "Mouvement social",
+      "disruption_id": "208db448-5ef5-4286-854d-b77c2016c2df",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6419",
+      "line_name": "6419",
+      "mode": "bus",
+      "period_end": "20261210T235900",
+      "period_start": "20261207T103800",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍Mouvement Social - Le 9 et 10 décembre 2026"
+    },
     "6419__43d6a927-98a4-486d-a44d-96b5c7567099": {
       "cause": "perturbation",
       "disruption_id": "43d6a927-98a4-486d-a44d-96b5c7567099",
@@ -23640,6 +24120,21 @@
       "status": "active",
       "title": "⚠🚍 Ligne 6419 - vendredi 4 décembre 2026"
     },
+    "6419__74abc324-9888-4206-a26b-05112073314b": {
+      "cause": "perturbation",
+      "disruption_id": "74abc324-9888-4206-a26b-05112073314b",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6419",
+      "line_name": "6419",
+      "mode": "bus",
+      "period_end": "20261207T130000",
+      "period_start": "20261207T063000",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "<p><p>En raison de contraintes d'exploitation, les départs suivants sont supprimés :</p><p> ❌Départs de Hôtel de Ville : 07h15, 08h15, 08h45, 09h40, 10h40</p><p> ❌Départs de Pont de Bezons : 06h30, 07"
+    },
     "6419__8d17a679-6d60-4b5f-86ed-71b4923dab2d": {
       "cause": "perturbation",
       "disruption_id": "8d17a679-6d60-4b5f-86ed-71b4923dab2d",
@@ -23674,7 +24169,7 @@
       "cause": "Travaux",
       "disruption_id": "9659361c-ab6f-45a8-8a24-97fac24acca8",
       "first_seen": "2026-09-26T12:32:46.125182+00:00",
-      "last_seen": "2026-12-07T01:58:33.552162+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
       "line_code": "6419",
       "line_name": "6419",
       "mode": "bus",
@@ -23985,6 +24480,21 @@
       "status": "active",
       "title": "⚠🚍 Ligne 6421 - lundi 30 novembre 2026"
     },
+    "6421__208db448-5ef5-4286-854d-b77c2016c2df": {
+      "cause": "Mouvement social",
+      "disruption_id": "208db448-5ef5-4286-854d-b77c2016c2df",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6421",
+      "line_name": "6421",
+      "mode": "bus",
+      "period_end": "20261210T235900",
+      "period_start": "20261207T103800",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍Mouvement Social - Le 9 et 10 décembre 2026"
+    },
     "6421__21580d24-fcff-4d28-8e51-8e92b26dc639": {
       "cause": "perturbation",
       "disruption_id": "21580d24-fcff-4d28-8e51-8e92b26dc639",
@@ -24120,6 +24630,21 @@
       "status": "active",
       "title": "⚠🚍 Ligne 6421 - vendredi 20 novembre 2026"
     },
+    "6421__537550a7-7f72-4826-b33c-a9a900a769d5": {
+      "cause": "perturbation",
+      "disruption_id": "537550a7-7f72-4826-b33c-a9a900a769d5",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6421",
+      "line_name": "6421",
+      "mode": "bus",
+      "period_end": "20261208T020000",
+      "period_start": "20261207T063900",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍 Ligne 6421 - lundi 7 décembre 2026"
+    },
     "6421__615e4ba5-9009-4a2e-937d-30b71aa1c89f": {
       "cause": "perturbation",
       "disruption_id": "615e4ba5-9009-4a2e-937d-30b71aa1c89f",
@@ -24164,6 +24689,21 @@
       "severity": "bloquante",
       "status": "active",
       "title": "⚠🚍 Mouvement social - mercredi 2 décembre 2026"
+    },
+    "6421__72b4d6c1-815a-46e1-b1c8-e5db13e2c4e1": {
+      "cause": "perturbation",
+      "disruption_id": "72b4d6c1-815a-46e1-b1c8-e5db13e2c4e1",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6421",
+      "line_name": "6421",
+      "mode": "bus",
+      "period_end": "20261208T020000",
+      "period_start": "20261207T064300",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍 Ligne 6421 - lundi 7 décembre 2026"
     },
     "6421__78776e89-7d8e-430d-9ea4-9fcc75efbb5e": {
       "cause": "perturbation",
@@ -24439,7 +24979,7 @@
       "cause": "perturbation",
       "disruption_id": "dbcc3395-af3e-42ee-b3be-192bac04967d",
       "first_seen": "2026-12-05T13:48:11.881490+00:00",
-      "last_seen": "2026-12-07T01:58:33.552162+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
       "line_code": "6421",
       "line_name": "6421",
       "mode": "bus",
@@ -24630,6 +25170,21 @@
       "status": "past",
       "title": "⚠🚍 Ligne 6422 - samedi 5 décembre 2026"
     },
+    "6422__208db448-5ef5-4286-854d-b77c2016c2df": {
+      "cause": "Mouvement social",
+      "disruption_id": "208db448-5ef5-4286-854d-b77c2016c2df",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6422",
+      "line_name": "6422",
+      "mode": "bus",
+      "period_end": "20261210T235900",
+      "period_start": "20261207T103800",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍Mouvement Social - Le 9 et 10 décembre 2026"
+    },
     "6422__5363fa71-3552-4fd1-83e6-829f10a33886": {
       "cause": "perturbation",
       "disruption_id": "5363fa71-3552-4fd1-83e6-829f10a33886",
@@ -24795,6 +25350,36 @@
       "status": "active",
       "title": "<p><strong>⚠️Mouvement social - À partir du lundi 19 octobre 2026</strong></p><p>&nbsp;</p><p>En raison d'un mouvement social, des perturbations peuvent survenir sur les lignes <strong>6401</strong>, "
     },
+    "6423__16ea7953-24d5-4c2d-8811-4b7989af809a": {
+      "cause": "perturbation",
+      "disruption_id": "16ea7953-24d5-4c2d-8811-4b7989af809a",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6423",
+      "line_name": "6423",
+      "mode": "bus",
+      "period_end": "20261207T130000",
+      "period_start": "20261207T062500",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍 Ligne 6423 - lundi 7 décembre 2026"
+    },
+    "6423__208db448-5ef5-4286-854d-b77c2016c2df": {
+      "cause": "Mouvement social",
+      "disruption_id": "208db448-5ef5-4286-854d-b77c2016c2df",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6423",
+      "line_name": "6423",
+      "mode": "bus",
+      "period_end": "20261210T235900",
+      "period_start": "20261207T103800",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍Mouvement Social - Le 9 et 10 décembre 2026"
+    },
     "6423__22cc32a7-5de1-458e-95f9-84fb42641e6b": {
       "cause": "perturbation",
       "disruption_id": "22cc32a7-5de1-458e-95f9-84fb42641e6b",
@@ -24934,7 +25519,7 @@
       "cause": "perturbation",
       "disruption_id": "9c4b79b6-6412-432d-80b8-69e0b7676c0e",
       "first_seen": "2026-09-26T12:32:46.125182+00:00",
-      "last_seen": "2026-12-07T01:58:33.552162+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
       "line_code": "6423",
       "line_name": "6423",
       "mode": "bus",
@@ -25230,6 +25815,21 @@
       "status": "active",
       "title": "Ligne 6424 - vendredi 27 novembre 2026"
     },
+    "6424__208db448-5ef5-4286-854d-b77c2016c2df": {
+      "cause": "Mouvement social",
+      "disruption_id": "208db448-5ef5-4286-854d-b77c2016c2df",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6424",
+      "line_name": "6424",
+      "mode": "bus",
+      "period_end": "20261210T235900",
+      "period_start": "20261207T103800",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍Mouvement Social - Le 9 et 10 décembre 2026"
+    },
     "6424__2869eb6f-7767-4fea-808a-3671458d67ae": {
       "cause": "perturbation",
       "disruption_id": "2869eb6f-7767-4fea-808a-3671458d67ae",
@@ -25429,7 +26029,7 @@
       "cause": "perturbation",
       "disruption_id": "9c4b79b6-6412-432d-80b8-69e0b7676c0e",
       "first_seen": "2026-09-26T12:32:46.125182+00:00",
-      "last_seen": "2026-12-07T01:58:33.552162+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
       "line_code": "6424",
       "line_name": "6424",
       "mode": "bus",
@@ -25469,6 +26069,21 @@
       "severity": "perturbée",
       "status": "active",
       "title": "<p><p>⚠🚍 Ligne 6424 - mardi 27 octobre 2026</p><p>En raison de contraintes d'exploitation, les départs suivants sont supprimés :</p><p>❌Départ de Marché des Côteaux : 08h40</p><p>❌Départ de Gare de Ho"
+    },
+    "6424__acbeeec4-95dd-4232-b814-11805e576884": {
+      "cause": "perturbation",
+      "disruption_id": "acbeeec4-95dd-4232-b814-11805e576884",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6424",
+      "line_name": "6424",
+      "mode": "bus",
+      "period_end": "20261207T130000",
+      "period_start": "20261207T061800",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍 Ligne 6424 - lundi 7 décembre 2026"
     },
     "6424__ad92ccbd-edec-4161-b8ef-afe98e15e409": {
       "cause": "perturbation",
@@ -25579,7 +26194,7 @@
       "cause": "perturbation",
       "disruption_id": "0031ac27-d3f8-4489-ba5a-b1bdfeaf0fb0",
       "first_seen": "2026-11-17T19:45:09.944932+00:00",
-      "last_seen": "2026-12-07T01:58:33.552162+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
       "line_code": "6425",
       "line_name": "6425",
       "mode": "bus",
@@ -25634,6 +26249,21 @@
       "severity": "perturbée",
       "status": "active",
       "title": "⚠🚍 Ligne 6425 - jeudi 8 octobre 2026"
+    },
+    "6425__208db448-5ef5-4286-854d-b77c2016c2df": {
+      "cause": "Mouvement social",
+      "disruption_id": "208db448-5ef5-4286-854d-b77c2016c2df",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6425",
+      "line_name": "6425",
+      "mode": "bus",
+      "period_end": "20261210T235900",
+      "period_start": "20261207T103800",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍Mouvement Social - Le 9 et 10 décembre 2026"
     },
     "6425__47f9a3aa-e8af-4fa2-afa7-2b964bc1a868": {
       "cause": "perturbation",
@@ -25834,7 +26464,7 @@
       "cause": "perturbation",
       "disruption_id": "0031ac27-d3f8-4489-ba5a-b1bdfeaf0fb0",
       "first_seen": "2026-11-17T19:45:09.944932+00:00",
-      "last_seen": "2026-12-07T01:58:33.552162+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
       "line_code": "6426",
       "line_name": "6426",
       "mode": "bus",
@@ -25864,7 +26494,7 @@
       "cause": "perturbation",
       "disruption_id": "02b1de26-d7af-11f0-b89c-0a58a9feac02",
       "first_seen": "2026-09-26T12:32:46.125182+00:00",
-      "last_seen": "2026-12-07T01:58:33.552162+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
       "line_code": "6426",
       "line_name": "6426",
       "mode": "bus",
@@ -25874,6 +26504,21 @@
       "severity": "perturbée",
       "status": "active",
       "title": "⚠🚍 Ligne 26 - du lundi 15 décembre au vendredi 31 décembre 2027"
+    },
+    "6426__208db448-5ef5-4286-854d-b77c2016c2df": {
+      "cause": "Mouvement social",
+      "disruption_id": "208db448-5ef5-4286-854d-b77c2016c2df",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6426",
+      "line_name": "6426",
+      "mode": "bus",
+      "period_end": "20261210T235900",
+      "period_start": "20261207T103800",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍Mouvement Social - Le 9 et 10 décembre 2026"
     },
     "6426__2ebdceec-7c06-4535-83fb-877971dee088": {
       "cause": "perturbation",
@@ -25980,6 +26625,21 @@
       "status": "active",
       "title": "⚠🚍 Ligne 6426 - vendredi 23 octobre 2026"
     },
+    "6426__832b77f2-0922-4151-aafd-7d1f7d6d19d1": {
+      "cause": "perturbation",
+      "disruption_id": "832b77f2-0922-4151-aafd-7d1f7d6d19d1",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6426",
+      "line_name": "6426",
+      "mode": "bus",
+      "period_end": "20261207T130000",
+      "period_start": "20261207T062200",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "<p><p>En raison de contraintes d'exploitation, les départs suivants sont supprimés :</p><p> ❌Départs de Gare de Sartrouville : 06h35, 07h20</p><p>Nous vous prions de bien vouloir nous excuser pour la "
+    },
     "6426__8ed16f98-b85a-40be-bb89-f310c2d9e3db": {
       "cause": "Mouvement social",
       "disruption_id": "8ed16f98-b85a-40be-bb89-f310c2d9e3db",
@@ -26069,6 +26729,21 @@
       "severity": "perturbée",
       "status": "active",
       "title": "⚠🚍 Ligne 6427 - vendredi 20 novembre 2026"
+    },
+    "6427__208db448-5ef5-4286-854d-b77c2016c2df": {
+      "cause": "Mouvement social",
+      "disruption_id": "208db448-5ef5-4286-854d-b77c2016c2df",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6427",
+      "line_name": "6427",
+      "mode": "bus",
+      "period_end": "20261210T235900",
+      "period_start": "20261207T103800",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍Mouvement Social - Le 9 et 10 décembre 2026"
     },
     "6427__31bef9a7-119d-4de4-bda7-63eaedf76d7b": {
       "cause": "perturbation",
@@ -26189,6 +26864,21 @@
       "severity": "perturbée",
       "status": "active",
       "title": "<p><p>⚠🚍 Ligne 6427 - mercredi 7 octobre 2026</p><p>En raison de contraintes d'exploitation, les départs suivants sont supprimés :</p><p>❌Départs de Place du Docteur Roux : 07h30, 08h19, 09h10, 09h59<"
+    },
+    "6427__8be13c73-ac9b-4b46-9985-9749b9d726a6": {
+      "cause": "perturbation",
+      "disruption_id": "8be13c73-ac9b-4b46-9985-9749b9d726a6",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6427",
+      "line_name": "6427",
+      "mode": "bus",
+      "period_end": "20261207T130000",
+      "period_start": "20261207T065200",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍 Ligne 6427 - lundi 7 décembre 2026"
     },
     "6427__8d17a679-6d60-4b5f-86ed-71b4923dab2d": {
       "cause": "perturbation",
@@ -26494,7 +27184,7 @@
       "cause": "Travaux",
       "disruption_id": "60881944-1ea8-494b-b0e1-f1db013a3dee",
       "first_seen": "2026-09-26T12:32:46.125182+00:00",
-      "last_seen": "2026-12-07T01:58:33.552162+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
       "line_code": "6428",
       "line_name": "6428",
       "mode": "bus",
@@ -26524,7 +27214,7 @@
       "cause": "information",
       "disruption_id": "9267835b-f855-435c-bcf2-7be7bf224a14",
       "first_seen": "2026-10-31T14:46:12.040050+00:00",
-      "last_seen": "2026-12-07T01:58:33.552162+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
       "line_code": "6428",
       "line_name": "6428",
       "mode": "bus",
@@ -26539,7 +27229,7 @@
       "cause": "Travaux",
       "disruption_id": "9659361c-ab6f-45a8-8a24-97fac24acca8",
       "first_seen": "2026-09-26T12:32:46.125182+00:00",
-      "last_seen": "2026-12-07T01:58:33.552162+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
       "line_code": "6428",
       "line_name": "6428",
       "mode": "bus",
@@ -26625,6 +27315,21 @@
       "status": "active",
       "title": "⚠🚍 Ligne 6429 - vendredi 20 novembre 2026"
     },
+    "6429__208db448-5ef5-4286-854d-b77c2016c2df": {
+      "cause": "Mouvement social",
+      "disruption_id": "208db448-5ef5-4286-854d-b77c2016c2df",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6429",
+      "line_name": "6429",
+      "mode": "bus",
+      "period_end": "20261210T235900",
+      "period_start": "20261207T103800",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍Mouvement Social - Le 9 et 10 décembre 2026"
+    },
     "6429__36696bca-37f5-42f5-b5de-959caf3a9641": {
       "cause": "perturbation",
       "disruption_id": "36696bca-37f5-42f5-b5de-959caf3a9641",
@@ -26704,7 +27409,7 @@
       "cause": "perturbation",
       "disruption_id": "9c4b79b6-6412-432d-80b8-69e0b7676c0e",
       "first_seen": "2026-09-26T12:32:46.125182+00:00",
-      "last_seen": "2026-12-07T01:58:33.552162+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
       "line_code": "6429",
       "line_name": "6429",
       "mode": "bus",
@@ -26849,6 +27554,21 @@
       "severity": "perturbée",
       "status": "active",
       "title": "<p><p><b>⚠🚍 Ligne 6430 - mardi 13 octobre 2026</b></p><p>En raison de contraintes d'exploitation, les départs suivants sont supprimés :</p><p>❌Départs de Gare de Chatou - Croissy : 07h10, 07h30, 08h15"
+    },
+    "6430__208db448-5ef5-4286-854d-b77c2016c2df": {
+      "cause": "Mouvement social",
+      "disruption_id": "208db448-5ef5-4286-854d-b77c2016c2df",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6430",
+      "line_name": "6430",
+      "mode": "bus",
+      "period_end": "20261210T235900",
+      "period_start": "20261207T103800",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍Mouvement Social - Le 9 et 10 décembre 2026"
     },
     "6430__4efa7406-dfa7-4847-a2be-29f4097b7b7b": {
       "cause": "perturbation",
@@ -27184,7 +27904,7 @@
       "cause": "Travaux",
       "disruption_id": "9659361c-ab6f-45a8-8a24-97fac24acca8",
       "first_seen": "2026-09-26T12:32:46.125182+00:00",
-      "last_seen": "2026-12-07T01:58:33.552162+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
       "line_code": "6432",
       "line_name": "6432",
       "mode": "bus",
@@ -27239,6 +27959,21 @@
       "severity": "perturbée",
       "status": "active",
       "title": "<p><strong>⚠️🚍Mouvement social - Vendredi 09 octobre 2026</strong></p><p><br>En raison d'un mouvement social, des perturbations sont à prévoir sur vos lignes <strong>6401, 6402, 6403, 6411, 6413, 6414"
+    },
+    "6433__208db448-5ef5-4286-854d-b77c2016c2df": {
+      "cause": "Mouvement social",
+      "disruption_id": "208db448-5ef5-4286-854d-b77c2016c2df",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6433",
+      "line_name": "6433",
+      "mode": "bus",
+      "period_end": "20261210T235900",
+      "period_start": "20261207T103800",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍Mouvement Social - Le 9 et 10 décembre 2026"
     },
     "6433__5eed2396-15ed-47f5-b3fa-ac27952be70e": {
       "cause": "perturbation",
@@ -27345,6 +28080,21 @@
       "status": "active",
       "title": "<p><strong>⚠🚍#InfoTrafic - Ligne 6433 - Dimanche 11 octobre 2026 de 06h00 à 18h00</strong></p><p>&nbsp;</p><p>En raison d’une épreuve de triathlon sur la commune de Sartrouville, votre ligne sera dévi"
     },
+    "6433__ba88a1d9-c1fb-4e6f-80fe-bc2f8ffb84fc": {
+      "cause": "perturbation",
+      "disruption_id": "ba88a1d9-c1fb-4e6f-80fe-bc2f8ffb84fc",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6433",
+      "line_name": "6433",
+      "mode": "bus",
+      "period_end": "20261210T235900",
+      "period_start": "20261207T090000",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍#InfoTrafic - Ligne 6433 - Mercredi 09 et Jeudi 10 Décembre 2026 de 08h00 à 18h00"
+    },
     "6433__c38246fa-e20b-4b4a-b318-045b99d12e1c": {
       "cause": "perturbation",
       "disruption_id": "c38246fa-e20b-4b4a-b318-045b99d12e1c",
@@ -27419,6 +28169,21 @@
       "severity": "perturbée",
       "status": "active",
       "title": "<p><p>⚠🚍 Ligne 6434 - lundi 9 novembre 2026</p><p>En raison de contraintes d'exploitation, les départs suivants sont supprimés :</p><p>❌Départs de Gare de Houilles - Carrières-sur-Seine : 07h25, 08h05"
+    },
+    "6434__208db448-5ef5-4286-854d-b77c2016c2df": {
+      "cause": "Mouvement social",
+      "disruption_id": "208db448-5ef5-4286-854d-b77c2016c2df",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6434",
+      "line_name": "6434",
+      "mode": "bus",
+      "period_end": "20261210T235900",
+      "period_start": "20261207T103800",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍Mouvement Social - Le 9 et 10 décembre 2026"
     },
     "6434__22a5e9c1-cae1-4569-812a-8619de4d1da2": {
       "cause": "perturbation",
@@ -27629,6 +28394,21 @@
       "severity": "perturbée",
       "status": "active",
       "title": "<p><p>⚠🚍 Ligne 6434 - lundi 16 novembre 2026</p><p>En raison de contraintes d'exploitation, les départs suivants sont supprimés :</p><p>❌Départs de Gare de Houilles - Carrières-sur-Seine : 16h45, 17h2"
+    },
+    "6434__e0ca3463-54a1-40aa-954d-c87eab6aa17a": {
+      "cause": "perturbation",
+      "disruption_id": "e0ca3463-54a1-40aa-954d-c87eab6aa17a",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6434",
+      "line_name": "6434",
+      "mode": "bus",
+      "period_end": "20261207T130000",
+      "period_start": "20261207T065400",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍 Ligne 6434 - lundi 7 décembre 2026"
     },
     "6434__e2dc6669-7442-43d9-b02d-052127b6e234": {
       "cause": "perturbation",
@@ -27855,6 +28635,36 @@
       "status": "active",
       "title": "⚠🚍 Lignes 6405, 6415, 6417, 6435 - Les 09 & 10 novembre 2026"
     },
+    "6435__f4b333f1-ec0e-481d-8dcd-fefc6fc9c0b7": {
+      "cause": "perturbation",
+      "disruption_id": "f4b333f1-ec0e-481d-8dcd-fefc6fc9c0b7",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6435",
+      "line_name": "6435",
+      "mode": "bus",
+      "period_end": "20261207T200000",
+      "period_start": "20261207T114500",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍 Ligne 6435 - lundi 7 décembre 2026"
+    },
+    "6436__208db448-5ef5-4286-854d-b77c2016c2df": {
+      "cause": "Mouvement social",
+      "disruption_id": "208db448-5ef5-4286-854d-b77c2016c2df",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6436",
+      "line_name": "6436",
+      "mode": "bus",
+      "period_end": "20261210T235900",
+      "period_start": "20261207T103800",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍Mouvement Social - Le 9 et 10 décembre 2026"
+    },
     "6436__3bf8c0b0-21a0-40ce-88f3-7293846934ce": {
       "cause": "perturbation",
       "disruption_id": "3bf8c0b0-21a0-40ce-88f3-7293846934ce",
@@ -27945,6 +28755,21 @@
       "status": "active",
       "title": "<p><strong>⚠️🚍Mouvement social - Vendredi 09 octobre 2026</strong></p><p><br><span style=\"background-color:rgb(255,255,255);color:rgb(15,20,25);\">En raison du blocage de notre dépôt, aucun bus ne circ"
     },
+    "6437__208db448-5ef5-4286-854d-b77c2016c2df": {
+      "cause": "Mouvement social",
+      "disruption_id": "208db448-5ef5-4286-854d-b77c2016c2df",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6437",
+      "line_name": "6437",
+      "mode": "bus",
+      "period_end": "20261210T235900",
+      "period_start": "20261207T103800",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍Mouvement Social - Le 9 et 10 décembre 2026"
+    },
     "6437__6aa2c4e8-4809-4de9-a8a4-452be41bec2e": {
       "cause": "Mouvement social",
       "disruption_id": "6aa2c4e8-4809-4de9-a8a4-452be41bec2e",
@@ -28004,6 +28829,21 @@
       "severity": "perturbée",
       "status": "active",
       "title": "⚠️🚍#InfoTrafic -  Argenteuil Boucles de Seine - Montesson La Boucle - Jeudi 08 octobre 2026"
+    },
+    "6438__208db448-5ef5-4286-854d-b77c2016c2df": {
+      "cause": "Mouvement social",
+      "disruption_id": "208db448-5ef5-4286-854d-b77c2016c2df",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6438",
+      "line_name": "6438",
+      "mode": "bus",
+      "period_end": "20261210T235900",
+      "period_start": "20261207T103800",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍Mouvement Social - Le 9 et 10 décembre 2026"
     },
     "6438__6aa2c4e8-4809-4de9-a8a4-452be41bec2e": {
       "cause": "Mouvement social",
@@ -28155,6 +28995,21 @@
       "status": "active",
       "title": "⚠🚍 Ligne 6439 - jeudi 3 décembre 2026"
     },
+    "6439__b3b70e9e-14d9-4802-949c-14aec4c2f6b4": {
+      "cause": "perturbation",
+      "disruption_id": "b3b70e9e-14d9-4802-949c-14aec4c2f6b4",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6439",
+      "line_name": "6439",
+      "mode": "bus",
+      "period_end": "20261207T200000",
+      "period_start": "20261207T114200",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍 Ligne 6439 - lundi 7 décembre 2026"
+    },
     "6439__e291b3c8-04e4-40fb-9e6e-00316ca51d61": {
       "cause": "Mouvement social",
       "disruption_id": "e291b3c8-04e4-40fb-9e6e-00316ca51d61",
@@ -28204,7 +29059,7 @@
       "cause": "Travaux",
       "disruption_id": "f0e16374-189c-408a-a861-60f70e2f2e35",
       "first_seen": "2026-11-30T22:55:05.658265+00:00",
-      "last_seen": "2026-12-07T01:58:33.552162+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
       "line_code": "6451",
       "line_name": "6451",
       "mode": "bus",
@@ -28219,7 +29074,7 @@
       "cause": "perturbation",
       "disruption_id": "fe579402-dba4-4338-bf9b-599aa7bcfe39",
       "first_seen": "2026-11-18T18:58:11.337323+00:00",
-      "last_seen": "2026-12-07T01:58:33.552162+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
       "line_code": "6451",
       "line_name": "6451",
       "mode": "bus",
@@ -28249,7 +29104,7 @@
       "cause": "Travaux",
       "disruption_id": "e9accee0-d90a-4475-b318-91bc1fbce13a",
       "first_seen": "2026-09-26T12:32:46.125182+00:00",
-      "last_seen": "2026-12-07T01:58:33.552162+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
       "line_code": "6452",
       "line_name": "6452",
       "mode": "bus",
@@ -28259,6 +29114,21 @@
       "severity": "perturbée",
       "status": "active",
       "title": "🚍#InfoTrafic - Ligne 6452 - Du 07 septembre au 18 décembre 2026"
+    },
+    "6454__208db448-5ef5-4286-854d-b77c2016c2df": {
+      "cause": "Mouvement social",
+      "disruption_id": "208db448-5ef5-4286-854d-b77c2016c2df",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6454",
+      "line_name": "6454",
+      "mode": "bus",
+      "period_end": "20261210T235900",
+      "period_start": "20261207T103800",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍Mouvement Social - Le 9 et 10 décembre 2026"
     },
     "6454__6aa2c4e8-4809-4de9-a8a4-452be41bec2e": {
       "cause": "Mouvement social",
@@ -28304,6 +29174,21 @@
       "severity": "perturbée",
       "status": "active",
       "title": "⚠️🚍#InfoTrafic -  Argenteuil Boucles de Seine - Montesson La Boucle - Jeudi 08 octobre 2026"
+    },
+    "6455__208db448-5ef5-4286-854d-b77c2016c2df": {
+      "cause": "Mouvement social",
+      "disruption_id": "208db448-5ef5-4286-854d-b77c2016c2df",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6455",
+      "line_name": "6455",
+      "mode": "bus",
+      "period_end": "20261210T235900",
+      "period_start": "20261207T103800",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍Mouvement Social - Le 9 et 10 décembre 2026"
     },
     "6455__6aa2c4e8-4809-4de9-a8a4-452be41bec2e": {
       "cause": "Mouvement social",
@@ -28369,7 +29254,7 @@
       "cause": "perturbation",
       "disruption_id": "75f205c8-b3ae-43c4-9c2d-84849385b88d",
       "first_seen": "2026-10-31T08:31:28.978633+00:00",
-      "last_seen": "2026-12-07T01:58:33.552162+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
       "line_code": "6456",
       "line_name": "6456",
       "mode": "bus",
@@ -28394,6 +29279,21 @@
       "severity": "perturbée",
       "status": "active",
       "title": "⚠🚍 Lignes 1 et 56 - Du lundi 04 mai au 27 septembre 2026"
+    },
+    "6457__208db448-5ef5-4286-854d-b77c2016c2df": {
+      "cause": "Mouvement social",
+      "disruption_id": "208db448-5ef5-4286-854d-b77c2016c2df",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6457",
+      "line_name": "6457",
+      "mode": "bus",
+      "period_end": "20261210T235900",
+      "period_start": "20261207T103800",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍Mouvement Social - Le 9 et 10 décembre 2026"
     },
     "6457__28ec78d6-20a8-4ab1-8c30-2a41fe0c80cd": {
       "cause": "Mouvement social",
@@ -28474,7 +29374,7 @@
       "cause": "Travaux",
       "disruption_id": "0a61fbd8-e7e9-484f-a8f0-a16beedb7037",
       "first_seen": "2026-11-16T18:47:46.755654+00:00",
-      "last_seen": "2026-12-07T01:58:33.552162+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
       "line_code": "6464",
       "line_name": "6464",
       "mode": "bus",
@@ -28484,6 +29384,21 @@
       "severity": "perturbée",
       "status": "active",
       "title": "<p><p>⚠🚍<b> Ligne 6464, 6466 - du lundi 23 novembre au vendredi 18 décembre 2026</b></p><p>En raison des travaux Av Georges Clemenceau sur la commune de Sartrouville, les lignes 6464 et 6466 seront dé"
+    },
+    "6464__208db448-5ef5-4286-854d-b77c2016c2df": {
+      "cause": "Mouvement social",
+      "disruption_id": "208db448-5ef5-4286-854d-b77c2016c2df",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6464",
+      "line_name": "6464",
+      "mode": "bus",
+      "period_end": "20261210T235900",
+      "period_start": "20261207T103800",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍Mouvement Social - Le 9 et 10 décembre 2026"
     },
     "6464__2f07209a-2c53-4c1c-9993-b3e93ea0fb60": {
       "cause": "perturbation",
@@ -28559,6 +29474,21 @@
       "severity": "perturbée",
       "status": "active",
       "title": "<p><strong>⚠️🚍Mouvement social - Vendredi 09 octobre 2026</strong></p><p><br><span style=\"background-color:rgb(255,255,255);color:rgb(15,20,25);\">En raison du blocage de notre dépôt, aucun bus ne circ"
+    },
+    "6465__208db448-5ef5-4286-854d-b77c2016c2df": {
+      "cause": "Mouvement social",
+      "disruption_id": "208db448-5ef5-4286-854d-b77c2016c2df",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6465",
+      "line_name": "6465",
+      "mode": "bus",
+      "period_end": "20261210T235900",
+      "period_start": "20261207T103800",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍Mouvement Social - Le 9 et 10 décembre 2026"
     },
     "6465__2f07209a-2c53-4c1c-9993-b3e93ea0fb60": {
       "cause": "perturbation",
@@ -28669,7 +29599,7 @@
       "cause": "Travaux",
       "disruption_id": "0a61fbd8-e7e9-484f-a8f0-a16beedb7037",
       "first_seen": "2026-11-16T18:47:46.755654+00:00",
-      "last_seen": "2026-12-07T01:58:33.552162+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
       "line_code": "6466",
       "line_name": "6466",
       "mode": "bus",
@@ -28679,6 +29609,21 @@
       "severity": "perturbée",
       "status": "active",
       "title": "<p><p>⚠🚍<b> Ligne 6464, 6466 - du lundi 23 novembre au vendredi 18 décembre 2026</b></p><p>En raison des travaux Av Georges Clemenceau sur la commune de Sartrouville, les lignes 6464 et 6466 seront dé"
+    },
+    "6466__208db448-5ef5-4286-854d-b77c2016c2df": {
+      "cause": "Mouvement social",
+      "disruption_id": "208db448-5ef5-4286-854d-b77c2016c2df",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6466",
+      "line_name": "6466",
+      "mode": "bus",
+      "period_end": "20261210T235900",
+      "period_start": "20261207T103800",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍Mouvement Social - Le 9 et 10 décembre 2026"
     },
     "6466__2f07209a-2c53-4c1c-9993-b3e93ea0fb60": {
       "cause": "perturbation",
@@ -28724,6 +29669,21 @@
       "severity": "perturbée",
       "status": "active",
       "title": "⚠️🚍#InfoTrafic -  Argenteuil Boucles de Seine - Montesson La Boucle - Jeudi 08 octobre 2026"
+    },
+    "6467__208db448-5ef5-4286-854d-b77c2016c2df": {
+      "cause": "Mouvement social",
+      "disruption_id": "208db448-5ef5-4286-854d-b77c2016c2df",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6467",
+      "line_name": "6467",
+      "mode": "bus",
+      "period_end": "20261210T235900",
+      "period_start": "20261207T103800",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍Mouvement Social - Le 9 et 10 décembre 2026"
     },
     "6467__668345ce-8821-4581-935a-6fbc252bbda0": {
       "cause": "perturbation",
@@ -28785,6 +29745,21 @@
       "status": "active",
       "title": "⚠️🚍#InfoTrafic -  Argenteuil Boucles de Seine - Montesson La Boucle - Jeudi 08 octobre 2026"
     },
+    "6468__208db448-5ef5-4286-854d-b77c2016c2df": {
+      "cause": "Mouvement social",
+      "disruption_id": "208db448-5ef5-4286-854d-b77c2016c2df",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6468",
+      "line_name": "6468",
+      "mode": "bus",
+      "period_end": "20261210T235900",
+      "period_start": "20261207T103800",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍Mouvement Social - Le 9 et 10 décembre 2026"
+    },
     "6468__6aa2c4e8-4809-4de9-a8a4-452be41bec2e": {
       "cause": "Mouvement social",
       "disruption_id": "6aa2c4e8-4809-4de9-a8a4-452be41bec2e",
@@ -28845,6 +29820,21 @@
       "status": "active",
       "title": "⚠️🚍#InfoTrafic -  Argenteuil Boucles de Seine - Montesson La Boucle - Jeudi 08 octobre 2026"
     },
+    "6470__208db448-5ef5-4286-854d-b77c2016c2df": {
+      "cause": "Mouvement social",
+      "disruption_id": "208db448-5ef5-4286-854d-b77c2016c2df",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6470",
+      "line_name": "6470",
+      "mode": "bus",
+      "period_end": "20261210T235900",
+      "period_start": "20261207T103800",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍Mouvement Social - Le 9 et 10 décembre 2026"
+    },
     "6470__6aa2c4e8-4809-4de9-a8a4-452be41bec2e": {
       "cause": "Mouvement social",
       "disruption_id": "6aa2c4e8-4809-4de9-a8a4-452be41bec2e",
@@ -28890,6 +29880,21 @@
       "status": "active",
       "title": "⚠️🚍#InfoTrafic -  Argenteuil Boucles de Seine - Montesson La Boucle - Jeudi 08 octobre 2026"
     },
+    "6471__208db448-5ef5-4286-854d-b77c2016c2df": {
+      "cause": "Mouvement social",
+      "disruption_id": "208db448-5ef5-4286-854d-b77c2016c2df",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6471",
+      "line_name": "6471",
+      "mode": "bus",
+      "period_end": "20261210T235900",
+      "period_start": "20261207T103800",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍Mouvement Social - Le 9 et 10 décembre 2026"
+    },
     "6471__6aa2c4e8-4809-4de9-a8a4-452be41bec2e": {
       "cause": "Mouvement social",
       "disruption_id": "6aa2c4e8-4809-4de9-a8a4-452be41bec2e",
@@ -28934,6 +29939,21 @@
       "severity": "perturbée",
       "status": "active",
       "title": "⚠️🚍#InfoTrafic -  Argenteuil Boucles de Seine - Montesson La Boucle - Jeudi 08 octobre 2026"
+    },
+    "6472__208db448-5ef5-4286-854d-b77c2016c2df": {
+      "cause": "Mouvement social",
+      "disruption_id": "208db448-5ef5-4286-854d-b77c2016c2df",
+      "first_seen": "2026-12-07T11:20:07.907261+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
+      "line_code": "6472",
+      "line_name": "6472",
+      "mode": "bus",
+      "period_end": "20261210T235900",
+      "period_start": "20261207T103800",
+      "raw_cause": "perturbation",
+      "severity": "perturbée",
+      "status": "active",
+      "title": "⚠🚍Mouvement Social - Le 9 et 10 décembre 2026"
     },
     "6472__6aa2c4e8-4809-4de9-a8a4-452be41bec2e": {
       "cause": "Mouvement social",
@@ -30844,7 +31864,7 @@
       "cause": "information",
       "disruption_id": "08e9d9e1-3096-4129-9cca-3234e57b014c",
       "first_seen": "2026-09-26T12:32:46.125182+00:00",
-      "last_seen": "2026-12-07T01:58:33.552162+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
       "line_code": "A01 PPM",
       "line_name": "A01 Paris Porte Maillot",
       "mode": "bus",
@@ -30859,7 +31879,7 @@
       "cause": "information",
       "disruption_id": "dbedc9f8-8ea8-41f1-9188-2df40459dcff",
       "first_seen": "2026-09-26T12:32:46.125182+00:00",
-      "last_seen": "2026-12-07T01:58:33.552162+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
       "line_code": "A04 VIL",
       "line_name": "A04 Paris La Villette",
       "mode": "bus",
@@ -32929,7 +33949,7 @@
       "cause": "Travaux",
       "disruption_id": "34d58e2e-e102-11ef-b937-0a58a9feac02",
       "first_seen": "2026-09-26T12:32:46.125182+00:00",
-      "last_seen": "2026-12-07T01:58:33.552162+00:00",
+      "last_seen": "2026-12-07T11:20:07.907261+00:00",
       "line_code": "N16",
       "line_name": "N16",
       "mode": "bus",
@@ -33646,5 +34666,5 @@
       "title": "<p>En raison de la démolition puis de la pose d’un pont provisoire, la circulation sur le pont de Courcelles sous Jouarre (RD204) sera interdite le lundi 19 octobre et le mercredi 28 octobre.<br>En co"
     }
   },
-  "last_updated": "2026-12-07T01:58:33.552162+00:00"
+  "last_updated": "2026-12-07T11:20:07.907261+00:00"
 }
